@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "name": "ston",
+    "category": "ring",
+    "description": "..",
+    "images": [
+      "https://i.postimg.cc/d3QV9w8P/Template-Bag-7-(8).jpg",
+      "ttps://i.postimg.cc/C5Mx4Sjw/Template-Bag-7-(9).jpg"
+    ],
+    "metal": "22",
+    "stone": "3",
+    "productId": "kk-bk-2009",
+    "weight": "3.500"
+  }
+]
