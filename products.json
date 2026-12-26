@@ -11,5 +11,19 @@
     "stone": "3",
     "productId": "kk-bk-2009",
     "weight": "3.500"
+  },
+  {
+    "name": "stud",
+    "category": "stud",
+    "description": ".....",
+    "images": [
+      "https://i.postimg.cc/8CfjZp0G/The-Art-of-Being-Cute-theaiclip-Would-you-make-this-cute-kitty-your-wallpaper-Cat-Wallpaper.jpg",
+      "https://i.postimg.cc/BvPXmSV4/The-Art-of-Being-Cute-theaiclip-Would-you-make-this-cute-kitty-your-wallpaper-Cat-Wallpaper.jpg",
+      "https://i.postimg.cc/W1HdmFXV/The-Art-of-Being-Cute-theaiclip-Would-you-make-this-cute-kitty-your-wallpaper-Cat-Wallpaper.jpg"
+    ],
+    "metal": "92",
+    "stone": "0",
+    "productId": "b2c-sj-002",
+    "weight": "5"
   }
 ]
