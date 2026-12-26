@@ -25,5 +25,18 @@
     "stone": "0",
     "productId": "b2c-sj-002",
     "weight": "5"
+  },
+  {
+    "name": "kada",
+    "category": "kada",
+    "description": "....no.....",
+    "images": [
+      "https://i.postimg.cc/fRrV7tBh/The-Art-of-Being-Cute-theaiclip-Would-you-make-this-cute-kitty-your-wallpaper-Cat-Wallpaper.jpg",
+      "https://i.postimg.cc/vZN47g3b/The-Art-of-Being-Cute-theaiclip-Would-you-make-this-cute-kitty-your-wallpaper-Cat-Wallpaper.jpg"
+    ],
+    "metal": "92",
+    "stone": "0",
+    "productId": "b2c-sj-003",
+    "weight": "10"
   }
 ]
